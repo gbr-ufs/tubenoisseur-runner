@@ -2,30 +2,30 @@
 
 Top Sources:
 
-- <www.phoronix.com> = 59
-- <linuxiac.com> = 45
+- <www.phoronix.com> = 61
+- <linuxiac.com> = 46
 - <itsfoss.com> = 37
-- <www.gamingonlinux.com> = 32
+- <www.gamingonlinux.com> = 33
 - <github.com> = 29
-- <www.omgubuntu.co.uk> = 25
+- <www.omgubuntu.co.uk> = 27
 - <www.techradar.com> = 23
-- <discourse.ubuntu.com> = 12
+- <discourse.ubuntu.com> = 13
 - <blogs.gnome.org> = 10
-- <arstechnica.com> = 8
+- <arstechnica.com> = 9
+- <blog.documentfoundation.org> = 8
 - <blog.mozilla.org> = 8
 - <9to5linux.com> = 7
 - <blog.linuxmint.com> = 7
-- <blog.documentfoundation.org> = 6
+- <internxt.com> = 6
 - <store.steampowered.com> = 6
 - <fedoramagazine.org> = 5
-- <internxt.com> = 5
+- <www.theregister.com> = 5
 - <blogs.kde.org> = 4
 - <discussion.fedoraproject.org> = 4
 - <gitlab.gnome.org> = 4
 - <proton.me> = 4
 - <www.androidauthority.com> = 4
 - <www.bleepingcomputer.com> = 4
-- <www.theregister.com> = 4
 - <frame.work> = 3
 - <lists.fedoraproject.org> = 3
 - <pointieststick.com> = 3
@@ -43,6 +43,7 @@ Top Sources:
 - <canonical.com> = 2
 - <community.kde.org> = 2
 - <cutefish.org> = 2
+- <feed.itsfoss.com> = 2
 - <gs.statcounter.com> = 2
 - <guides.frame.work> = 2
 - <hostinger.com> = 2
@@ -96,7 +97,6 @@ Top Sources:
 - <en.ubunlog.com> = 1
 - <enblog.eischmann.cz> = 1
 - <espanso.org> = 1
-- <feed.itsfoss.com> = 1
 - <ferdium.org> = 1
 - <filipfila.wordpress.com> = 1
 - <forum.artixlinux.org> = 1
@@ -154,6 +154,7 @@ Top Sources:
 - <starling.build> = 1
 - <superfile.dev> = 1
 - <support.mozilla.org> = 1
+- <system76.com> = 1
 - <t.me> = 1
 - <tesk.page> = 1
 - <thecybersecguru.com> = 1
@@ -202,6 +203,28 @@ Top Sources:
 - <x.com> = 1
 - <xint.io> = 1
 
+
+## Ubuntu immutable by default, Torvalds vs A.I. patches & more Linux Weekly News
+
+- ID: 39vmE8rF1zE
+- Published: 2026-11-28T07:56:12+00:00
+
+### References
+
+- <https://internxt.com/thelinuxexp>
+- <https://www.omgubuntu.co.uk/2026/11/ubuntu-ai-launcher-details>
+- <https://discourse.ubuntu.com/t/beyond-a-launcher-a-new-way-to-interact-with-ubuntu/92365?u=d0od>
+- <https://www.theregister.com/os-platforms/2026/11/20/ubuntu-core-desktop-targets-2804-debut-with-default-status-in-its-sights/5310837>
+- <https://www.phoronix.com/news/Linus-Torvalds-EXT4-AI-Big>
+- <https://www.phoronix.com/news/XNU-Linux>
+- <https://blog.documentfoundation.org/blog/2026/11/24/updated-and-more-restrictive-policy-for-llm-usage-in-libreoffice-development/>
+- <https://feed.itsfoss.com/link/24361/17538226/cachyos-november-release>
+- <https://www.omgubuntu.co.uk/2026/11/pop_os-26-04-lts-released>
+- <https://system76.com/blog/post/pop_os-26-04-lts-has-landed>
+- <https://linuxiac.com/libreoffice-downloads-hit-an-all-time-high-in-2025/>
+- <https://blog.documentfoundation.org/blog/2026/11/25/the-document-foundations-annual-report-2025/>
+- <https://arstechnica.com/gaming/2026/11/valve-says-it-might-have-to-raise-the-price-of-supply-limited-steam-machines/>
+- <https://www.gamingonlinux.com/2026/11/heroic-3-0-0-beta-1-brings-steam-and-itch-io-integration-a-new-ui-and-much-more/>
 
 ## Microsoft wouldn't move to Linux, so crazy devs put the real Windows shell on Linux
 
