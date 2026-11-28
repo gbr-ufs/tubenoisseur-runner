@@ -120,6 +120,7 @@
     "ladybird.org": 6,
     "launcher.epicgames.com": 1,
     "leginfo.legislature.ca.gov": 2,
+    "libreboot.org": 1,
     "linux.die.net": 1,
     "linux.kde.org": 1,
     "linuxiac.com": 2,
@@ -279,8 +280,16 @@
     "ncs.io"
   ],
   "feedURL": "https://www.youtube.com/feeds/videos.xml?channel_id=UCld68syR8Wi-GY_n4CaoJGA",
-  "lastVideoID": "txm4wvxKeG0",
+  "lastVideoID": "dFigChd9Y7s",
   "videos": [
+    {
+      "id": "dFigChd9Y7s",
+      "published": "2026-11-28T16:30:14+00:00",
+      "title": "Libreboot Bans Then Unbans AI",
+      "urls": [
+        "https://libreboot.org/news/clankers.html"
+      ]
+    },
     {
       "id": "txm4wvxKeG0",
       "published": "2026-11-26T16:30:15+00:00",

@@ -183,6 +183,7 @@ Top Sources:
 - <jellyfin.org> = 1
 - <kaffee.hnf.de> = 1
 - <launcher.epicgames.com> = 1
+- <libreboot.org> = 1
 - <linux.die.net> = 1
 - <linux.kde.org> = 1
 - <lists.fedoraproject.org> = 1
@@ -272,6 +273,15 @@ Top Sources:
 - <xint.io> = 1
 - <xlibre.net> = 1
 
+
+## Libreboot Bans Then Unbans AI
+
+- ID: dFigChd9Y7s
+- Published: 2026-11-28T16:30:14+00:00
+
+### References
+
+- <https://libreboot.org/news/clankers.html>
 
 ## What Keeps Linux Mint So Popular
 
