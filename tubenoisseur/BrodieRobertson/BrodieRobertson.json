@@ -280,8 +280,14 @@
     "ncs.io"
   ],
   "feedURL": "https://www.youtube.com/feeds/videos.xml?channel_id=UCld68syR8Wi-GY_n4CaoJGA",
-  "lastVideoID": "dFigChd9Y7s",
+  "lastVideoID": "WFfq3eBzWgQ",
   "videos": [
+    {
+      "id": "WFfq3eBzWgQ",
+      "published": "2026-11-29T16:30:00+00:00",
+      "title": "Perfection Is The Enemy Of Good",
+      "urls": []
+    },
     {
       "id": "dFigChd9Y7s",
       "published": "2026-11-28T16:30:14+00:00",

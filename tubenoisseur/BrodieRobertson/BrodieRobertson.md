@@ -274,6 +274,14 @@ Top Sources:
 - <xlibre.net> = 1
 
 
+## Perfection Is The Enemy Of Good
+
+- ID: WFfq3eBzWgQ
+- Published: 2026-11-29T16:30:00+00:00
+
+### References
+
+
 ## Libreboot Bans Then Unbans AI
 
 - ID: dFigChd9Y7s
