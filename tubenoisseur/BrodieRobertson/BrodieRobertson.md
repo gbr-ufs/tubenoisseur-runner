@@ -126,6 +126,7 @@ Top Sources:
 - <blog.linuxmint.com> = 1
 - <blog.myli.page> = 1
 - <blog.orhun.dev> = 1
+- <blog.vaxry.net> = 1
 - <blogs.gentoo.org> = 1
 - <blogs.microsoft.com> = 1
 - <blogs.windows.com> = 1
@@ -273,6 +274,15 @@ Top Sources:
 - <xint.io> = 1
 - <xlibre.net> = 1
 
+
+## Intellectual Laziness Is The Norm With Computers
+
+- ID: v4mMGY3rTLs
+- Published: 2026-11-30T16:30:05+00:00
+
+### References
+
+- <https://blog.vaxry.net/articles/2026-intellectualLaziness>
 
 ## Perfection Is The Enemy Of Good
 
