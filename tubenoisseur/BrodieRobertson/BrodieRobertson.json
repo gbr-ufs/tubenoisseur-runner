@@ -221,7 +221,7 @@
     "www.freexian.com": 1,
     "www.gamingonlinux.com": 4,
     "www.gentoo.org": 3,
-    "www.gimp.org": 1,
+    "www.gimp.org": 2,
     "www.githubstatus.com": 1,
     "www.gog.com": 2,
     "www.guru3d.com": 1,
@@ -281,8 +281,16 @@
     "ncs.io"
   ],
   "feedURL": "https://www.youtube.com/feeds/videos.xml?channel_id=UCld68syR8Wi-GY_n4CaoJGA",
-  "lastVideoID": "v4mMGY3rTLs",
+  "lastVideoID": "SSnTgRVPcSM",
   "videos": [
+    {
+      "id": "SSnTgRVPcSM",
+      "published": "2026-12-01T16:30:14+00:00",
+      "title": "The Biggest GIMP Meme Has Ended",
+      "urls": [
+        "https://www.gimp.org/news/2026/11/29/dev-update-shape-tool/"
+      ]
+    },
     {
       "id": "v4mMGY3rTLs",
       "published": "2026-11-30T16:30:05+00:00",

@@ -104,6 +104,7 @@ Top Sources:
 - <www.cloudflare.com> = 2
 - <www.collabora.com> = 2
 - <www.dotfurry.org> = 2
+- <www.gimp.org> = 2
 - <www.gog.com> = 2
 - <www.ioccc.org> = 2
 - <www.spurint.org> = 2
@@ -240,7 +241,6 @@ Top Sources:
 - <www.davidrevoy.com> = 1
 - <www.eff.org> = 1
 - <www.freexian.com> = 1
-- <www.gimp.org> = 1
 - <www.githubstatus.com> = 1
 - <www.guru3d.com> = 1
 - <www.ibiblio.org> = 1
@@ -274,6 +274,15 @@ Top Sources:
 - <xint.io> = 1
 - <xlibre.net> = 1
 
+
+## The Biggest GIMP Meme Has Ended
+
+- ID: SSnTgRVPcSM
+- Published: 2026-12-01T16:30:14+00:00
+
+### References
+
+- <https://www.gimp.org/news/2026/11/29/dev-update-shape-tool/>
 
 ## Intellectual Laziness Is The Norm With Computers
 
