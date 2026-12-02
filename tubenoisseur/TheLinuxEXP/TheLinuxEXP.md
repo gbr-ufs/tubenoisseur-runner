@@ -6,7 +6,7 @@ Top Sources:
 - <linuxiac.com> = 46
 - <itsfoss.com> = 37
 - <www.gamingonlinux.com> = 33
-- <github.com> = 29
+- <github.com> = 30
 - <www.omgubuntu.co.uk> = 27
 - <www.techradar.com> = 23
 - <discourse.ubuntu.com> = 13
@@ -203,6 +203,15 @@ Top Sources:
 - <x.com> = 1
 - <xint.io> = 1
 
+
+## Is Apple going to take over Linux's gaming spotlight?
+
+- ID: JVJjV3dSFgc
+- Published: 2026-12-01T13:38:22+00:00
+
+### References
+
+- <https://github.com/Broyojo/hadron>
 
 ## Ubuntu immutable by default, Torvalds vs A.I. patches & more Linux Weekly News
 

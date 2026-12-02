@@ -66,7 +66,7 @@
     "git.dec05eba.com": 1,
     "git.kernel.org": 1,
     "github.blog": 1,
-    "github.com": 29,
+    "github.com": 30,
     "gitlab.com": 1,
     "gitlab.freedesktop.org": 1,
     "gitlab.gnome.org": 4,
@@ -216,8 +216,16 @@
     "the-linux-experiment.creator-spring.com"
   ],
   "feedURL": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5UAwBUum7CPN5buc-_N1Fw",
-  "lastVideoID": "39vmE8rF1zE",
+  "lastVideoID": "JVJjV3dSFgc",
   "videos": [
+    {
+      "id": "JVJjV3dSFgc",
+      "published": "2026-12-01T13:38:22+00:00",
+      "title": "Is Apple going to take over Linux's gaming spotlight?",
+      "urls": [
+        "https://github.com/Broyojo/hadron"
+      ]
+    },
     {
       "id": "39vmE8rF1zE",
       "published": "2026-11-28T07:56:12+00:00",
