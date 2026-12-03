@@ -9,8 +9,8 @@ Top Sources:
 - <www.reddit.com> = 17
 - <www.phoronix.com> = 16
 - <youtu.be> = 14
+- <kde.org> = 12
 - <blogs.gnome.org> = 11
-- <kde.org> = 11
 - <gitlab.freedesktop.org> = 10
 - <invent.kde.org> = 10
 - <lkml.org> = 10
@@ -274,6 +274,15 @@ Top Sources:
 - <xint.io> = 1
 - <xlibre.net> = 1
 
+
+## Another Year Another KDE Donation Prompt
+
+- ID: KENeyuBuvjk
+- Published: 2026-12-02T16:30:36+00:00
+
+### References
+
+- <https://kde.org/community/donations/others/>
 
 ## The Biggest GIMP Meme Has Ended
 

@@ -117,7 +117,7 @@
     "itsfoss.com": 3,
     "jellyfin.org": 1,
     "kaffee.hnf.de": 1,
-    "kde.org": 11,
+    "kde.org": 12,
     "ladybird.org": 6,
     "launcher.epicgames.com": 1,
     "leginfo.legislature.ca.gov": 2,
@@ -281,8 +281,16 @@
     "ncs.io"
   ],
   "feedURL": "https://www.youtube.com/feeds/videos.xml?channel_id=UCld68syR8Wi-GY_n4CaoJGA",
-  "lastVideoID": "SSnTgRVPcSM",
+  "lastVideoID": "KENeyuBuvjk",
   "videos": [
+    {
+      "id": "KENeyuBuvjk",
+      "published": "2026-12-02T16:30:36+00:00",
+      "title": "Another Year Another KDE Donation Prompt",
+      "urls": [
+        "https://kde.org/community/donations/others/"
+      ]
+    },
     {
       "id": "SSnTgRVPcSM",
       "published": "2026-12-01T16:30:14+00:00",
