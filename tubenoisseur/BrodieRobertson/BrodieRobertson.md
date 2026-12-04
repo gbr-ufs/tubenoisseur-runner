@@ -61,6 +61,7 @@ Top Sources:
 - <alpinelinux.org> = 2
 - <asahilinux.org> = 2
 - <blog.gitea.com> = 2
+- <blog.linuxmint.com> = 2
 - <blog.sonny.re> = 2
 - <blog.vladzahorodnii.com> = 2
 - <brave.com> = 2
@@ -124,7 +125,6 @@ Top Sources:
 - <bbs.deepin.org> = 1
 - <blog.codeberg.org> = 1
 - <blog.documentfoundation.org> = 1
-- <blog.linuxmint.com> = 1
 - <blog.myli.page> = 1
 - <blog.orhun.dev> = 1
 - <blog.vaxry.net> = 1
@@ -251,6 +251,7 @@ Top Sources:
 - <www.kernel.org> = 1
 - <www.kroah.com> = 1
 - <www.linuxjournal.com> = 1
+- <www.linuxmint.com> = 1
 - <www.mail-archive.com> = 1
 - <www.notebookcheck.net> = 1
 - <www.openbsd.org> = 1
@@ -274,6 +275,16 @@ Top Sources:
 - <xint.io> = 1
 - <xlibre.net> = 1
 
+
+## Wayland Is Now Officially Support On Linux Mint
+
+- ID: vc6aMUeBvHA
+- Published: 2026-12-03T16:30:11+00:00
+
+### References
+
+- <https://www.linuxmint.com/rel_adrien_whatsnew.php>
+- <https://blog.linuxmint.com/?p=5120>
 
 ## Another Year Another KDE Donation Prompt
 
