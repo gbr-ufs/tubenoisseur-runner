@@ -2,29 +2,29 @@
 
 Top Sources:
 
-- <www.phoronix.com> = 61
+- <www.phoronix.com> = 62
 - <linuxiac.com> = 46
 - <itsfoss.com> = 37
 - <www.gamingonlinux.com> = 33
 - <github.com> = 30
-- <www.omgubuntu.co.uk> = 27
+- <www.omgubuntu.co.uk> = 28
 - <www.techradar.com> = 23
 - <discourse.ubuntu.com> = 13
 - <blogs.gnome.org> = 10
 - <arstechnica.com> = 9
-- <blog.documentfoundation.org> = 8
+- <blog.documentfoundation.org> = 9
+- <blog.linuxmint.com> = 8
 - <blog.mozilla.org> = 8
 - <9to5linux.com> = 7
-- <blog.linuxmint.com> = 7
 - <internxt.com> = 6
 - <store.steampowered.com> = 6
 - <fedoramagazine.org> = 5
+- <www.androidauthority.com> = 5
 - <www.theregister.com> = 5
 - <blogs.kde.org> = 4
 - <discussion.fedoraproject.org> = 4
 - <gitlab.gnome.org> = 4
 - <proton.me> = 4
-- <www.androidauthority.com> = 4
 - <www.bleepingcomputer.com> = 4
 - <frame.work> = 3
 - <lists.fedoraproject.org> = 3
@@ -50,6 +50,7 @@ Top Sources:
 - <kde.org> = 2
 - <lists.debian.org> = 2
 - <modal.cx> = 2
+- <onlineservices.epicgames.com> = 2
 - <techcrunch.com> = 2
 - <tintotint.eu> = 2
 - <ubuntu.com> = 2
@@ -57,6 +58,7 @@ Top Sources:
 - <www.collabora.com> = 2
 - <www.firefox.com> = 2
 - <www.fsf.org> = 2
+- <www.gimp.org> = 2
 - <www.microsoft.com> = 2
 - <www.neowin.net> = 2
 - <www.reuters.com> = 2
@@ -118,6 +120,7 @@ Top Sources:
 - <help.steampowered.com> = 1
 - <hindenburgresearch.com> = 1
 - <hwbusters.com> = 1
+- <inkscape.org> = 1
 - <isene.org> = 1
 - <junocomputers.com> = 1
 - <keepandroidopen.org> = 1
@@ -137,7 +140,6 @@ Top Sources:
 - <nura.eco> = 1
 - <nvidianews.nvidia.com> = 1
 - <omarchy.org> = 1
-- <onlineservices.epicgames.com> = 1
 - <open-buro.eu> = 1
 - <os.gnome.org> = 1
 - <os.tuxedocomputers.com> = 1
@@ -158,6 +160,7 @@ Top Sources:
 - <t.me> = 1
 - <tesk.page> = 1
 - <thecybersecguru.com> = 1
+- <thelibre.news> = 1
 - <thisweek.gnome.org> = 1
 - <usebottles.com> = 1
 - <useraven.org> = 1
@@ -179,8 +182,8 @@ Top Sources:
 - <www.engadget.com> = 1
 - <www.figma.com> = 1
 - <www.france24.com> = 1
-- <www.gimp.org> = 1
 - <www.heise.de> = 1
+- <www.howtogeek.com> = 1
 - <www.ign.com> = 1
 - <www.linuxfoundation.org> = 1
 - <www.macrumors.com> = 1
@@ -203,6 +206,24 @@ Top Sources:
 - <x.com> = 1
 - <xint.io> = 1
 
+
+## New Nvidia driver fully unlocks GPUs, Linux toughens AI rules & other Linux Weekly News
+
+- ID: tj7YLJ1my3o
+- Published: 2026-12-05T08:20:37+00:00
+
+### References
+
+- <https://www.howtogeek.com/linux-tightens-bug-reporting-rules/>
+- <https://blog.linuxmint.com/>
+- <https://www.phoronix.com/news/NVDRIVER-0.1>
+- <https://thelibre.news/how-i-closed-one-third-of-all-plasma-bugs/>
+- <https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta>
+- <https://www.androidauthority.com/lineageos-pc-port-updates-3741950/>
+- <https://www.omgubuntu.co.uk/2026/12/snap-slop-uploads-part-ii>
+- <https://www.gimp.org/news/2026/11/29/dev-update-shape-tool/>
+- <https://inkscape.org/release/inkscape-1.5alpha/>
+- <https://blog.documentfoundation.org/blog/2026/12/01/euro-office-and-the-default-format/>
 
 ## Is Apple going to take over Linux's gaming spotlight?
 
