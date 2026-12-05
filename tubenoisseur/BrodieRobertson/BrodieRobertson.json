@@ -97,7 +97,7 @@
     "git.kernel.org": 4,
     "gitea-open-letter.coding.social": 1,
     "gitea.com": 1,
-    "github.com": 90,
+    "github.com": 91,
     "gitlab.com": 1,
     "gitlab.freedesktop.org": 10,
     "gitlab.gnome.org": 6,
@@ -282,8 +282,16 @@
     "ncs.io"
   ],
   "feedURL": "https://www.youtube.com/feeds/videos.xml?channel_id=UCld68syR8Wi-GY_n4CaoJGA",
-  "lastVideoID": "vc6aMUeBvHA",
+  "lastVideoID": "iC-jPYRyZLo",
   "videos": [
+    {
+      "id": "iC-jPYRyZLo",
+      "published": "2026-12-05T16:30:28+00:00",
+      "title": "This Developer Tried To Vibe Code A CUPS Clone",
+      "urls": [
+        "https://github.com/vindeckyy/yindle/"
+      ]
+    },
     {
       "id": "vc6aMUeBvHA",
       "published": "2026-12-03T16:30:11+00:00",
