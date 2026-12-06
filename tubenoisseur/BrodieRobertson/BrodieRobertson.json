@@ -132,7 +132,7 @@
     "lkml.iu.edu": 2,
     "lkml.org": 10,
     "lkml.rescloud.iu.edu": 2,
-    "lore.kernel.org": 22,
+    "lore.kernel.org": 23,
     "lwn.net": 5,
     "mail.kde.org": 1,
     "mailarchive.ietf.org": 1,
@@ -282,8 +282,16 @@
     "ncs.io"
   ],
   "feedURL": "https://www.youtube.com/feeds/videos.xml?channel_id=UCld68syR8Wi-GY_n4CaoJGA",
-  "lastVideoID": "iC-jPYRyZLo",
+  "lastVideoID": "Ge5oTDQjRMo",
   "videos": [
+    {
+      "id": "Ge5oTDQjRMo",
+      "published": "2026-12-06T16:30:25+00:00",
+      "title": "Final Linus Torvalds Crash Out Of 2026",
+      "urls": [
+        "https://lore.kernel.org/lkml/awW86EI5fYafQx-o@mit.edu/"
+      ]
+    },
     {
       "id": "iC-jPYRyZLo",
       "published": "2026-12-05T16:30:28+00:00",

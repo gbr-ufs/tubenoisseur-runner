@@ -5,7 +5,7 @@ Top Sources:
 - <github.com> = 91
 - <lists.archlinux.org> = 34
 - <x.com> = 29
-- <lore.kernel.org> = 22
+- <lore.kernel.org> = 23
 - <www.reddit.com> = 17
 - <www.phoronix.com> = 16
 - <youtu.be> = 14
@@ -275,6 +275,15 @@ Top Sources:
 - <xint.io> = 1
 - <xlibre.net> = 1
 
+
+## Final Linus Torvalds Crash Out Of 2026
+
+- ID: Ge5oTDQjRMo
+- Published: 2026-12-06T16:30:25+00:00
+
+### References
+
+- <https://lore.kernel.org/lkml/awW86EI5fYafQx-o@mit.edu/>
 
 ## This Developer Tried To Vibe Code A CUPS Clone
 
