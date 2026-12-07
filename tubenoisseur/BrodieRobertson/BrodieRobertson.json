@@ -272,7 +272,8 @@
     "xint.io": 1,
     "xkcd.com": 2,
     "xlibre.net": 1,
-    "youtu.be": 14
+    "youtu.be": 14,
+    "zamundaaa.github.io": 1
   },
   "excludedDomains": [
     "brodierobertson.xyz",
@@ -282,8 +283,16 @@
     "ncs.io"
   ],
   "feedURL": "https://www.youtube.com/feeds/videos.xml?channel_id=UCld68syR8Wi-GY_n4CaoJGA",
-  "lastVideoID": "Ge5oTDQjRMo",
+  "lastVideoID": "ErEryfzpCAc",
   "videos": [
+    {
+      "id": "ErEryfzpCAc",
+      "published": "2026-12-07T16:30:21+00:00",
+      "title": "How To Write A Good Bug Report",
+      "urls": [
+        "https://zamundaaa.github.io/kde/2026/11/27/how-to-bug-report.html"
+      ]
+    },
     {
       "id": "Ge5oTDQjRMo",
       "published": "2026-12-06T16:30:25+00:00",

@@ -274,7 +274,17 @@ Top Sources:
 - <www.wiz.io> = 1
 - <xint.io> = 1
 - <xlibre.net> = 1
+- <zamundaaa.github.io> = 1
 
+
+## How To Write A Good Bug Report
+
+- ID: ErEryfzpCAc
+- Published: 2026-12-07T16:30:21+00:00
+
+### References
+
+- <https://zamundaaa.github.io/kde/2026/11/27/how-to-bug-report.html>
 
 ## Final Linus Torvalds Crash Out Of 2026
 
