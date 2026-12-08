@@ -11,10 +11,10 @@ Top Sources:
 - <youtu.be> = 14
 - <kde.org> = 12
 - <blogs.gnome.org> = 11
+- <blogs.kde.org> = 10
 - <gitlab.freedesktop.org> = 10
 - <invent.kde.org> = 10
 - <lkml.org> = 10
-- <blogs.kde.org> = 9
 - <web.archive.org> = 9
 - <wiki.archlinux.org> = 9
 - <www.sovereign.tech> = 9
@@ -276,6 +276,15 @@ Top Sources:
 - <xlibre.net> = 1
 - <zamundaaa.github.io> = 1
 
+
+## KDE Just Made A Fantastic Change To The System Tray
+
+- ID: FeqXz-c8odo
+- Published: 2026-12-08T16:30:26+00:00
+
+### References
+
+- <https://blogs.kde.org/2026/12/05/this-week-in-plasma-rearrange-able-system-tray-icons/>
 
 ## How To Write A Good Bug Report
 

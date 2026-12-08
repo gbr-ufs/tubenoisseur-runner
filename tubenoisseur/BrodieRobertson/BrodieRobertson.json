@@ -31,7 +31,7 @@
     "blog.vladzahorodnii.com": 2,
     "blogs.gentoo.org": 1,
     "blogs.gnome.org": 11,
-    "blogs.kde.org": 9,
+    "blogs.kde.org": 10,
     "blogs.microsoft.com": 1,
     "blogs.windows.com": 1,
     "boilingsteam.com": 1,
@@ -283,8 +283,16 @@
     "ncs.io"
   ],
   "feedURL": "https://www.youtube.com/feeds/videos.xml?channel_id=UCld68syR8Wi-GY_n4CaoJGA",
-  "lastVideoID": "ErEryfzpCAc",
+  "lastVideoID": "FeqXz-c8odo",
   "videos": [
+    {
+      "id": "FeqXz-c8odo",
+      "published": "2026-12-08T16:30:26+00:00",
+      "title": "KDE Just Made A Fantastic Change To The System Tray",
+      "urls": [
+        "https://blogs.kde.org/2026/12/05/this-week-in-plasma-rearrange-able-system-tray-icons/"
+      ]
+    },
     {
       "id": "ErEryfzpCAc",
       "published": "2026-12-07T16:30:21+00:00",
