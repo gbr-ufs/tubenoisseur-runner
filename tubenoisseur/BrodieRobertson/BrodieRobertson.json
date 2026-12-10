@@ -97,7 +97,7 @@
     "git.kernel.org": 4,
     "gitea-open-letter.coding.social": 1,
     "gitea.com": 1,
-    "github.com": 91,
+    "github.com": 92,
     "gitlab.com": 1,
     "gitlab.freedesktop.org": 10,
     "gitlab.gnome.org": 6,
@@ -131,8 +131,8 @@
     "lists.fedoraproject.org": 1,
     "lkml.iu.edu": 2,
     "lkml.org": 10,
-    "lkml.rescloud.iu.edu": 2,
-    "lore.kernel.org": 23,
+    "lkml.rescloud.iu.edu": 3,
+    "lore.kernel.org": 24,
     "lwn.net": 5,
     "mail.kde.org": 1,
     "mailarchive.ietf.org": 1,
@@ -197,6 +197,7 @@
     "upload.wikimedia.org": 3,
     "usbguard.github.io": 1,
     "uutils.org": 1,
+    "vino.fireburn.co.uk": 1,
     "voidlinux.org": 1,
     "waydro.id": 1,
     "web.archive.org": 9,
@@ -244,7 +245,7 @@
     "www.osnews.com": 5,
     "www.pcgamer.com": 3,
     "www.pcworld.com": 1,
-    "www.phoronix.com": 16,
+    "www.phoronix.com": 17,
     "www.raylib.com": 1,
     "www.reddit.com": 17,
     "www.redhat.com": 1,
@@ -283,8 +284,20 @@
     "ncs.io"
   ],
   "feedURL": "https://www.youtube.com/feeds/videos.xml?channel_id=UCld68syR8Wi-GY_n4CaoJGA",
-  "lastVideoID": "FeqXz-c8odo",
+  "lastVideoID": "G71Z_DNLWgo",
   "videos": [
+    {
+      "id": "G71Z_DNLWgo",
+      "published": "2026-12-09T16:30:21+00:00",
+      "title": "This Dev Is Going To War With Synaptics",
+      "urls": [
+        "https://www.phoronix.com/news/Synaptics-Blocks-Vino-Driver",
+        "https://lkml.rescloud.iu.edu/hypermail/linux/kernel/2610.1/14966.html",
+        "https://lore.kernel.org/all/CAHbf0-HH+r47O_FY2-5+pGn4y+SCM=B0xnqEUEK4-+YZ4eMb8Q@mail.gmail.com/",
+        "https://github.com/FireBurn/Vino",
+        "https://vino.fireburn.co.uk/"
+      ]
+    },
     {
       "id": "FeqXz-c8odo",
       "published": "2026-12-08T16:30:26+00:00",

@@ -2,12 +2,12 @@
 
 Top Sources:
 
-- <github.com> = 91
+- <github.com> = 92
 - <lists.archlinux.org> = 34
 - <x.com> = 29
-- <lore.kernel.org> = 23
+- <lore.kernel.org> = 24
+- <www.phoronix.com> = 17
 - <www.reddit.com> = 17
-- <www.phoronix.com> = 16
 - <youtu.be> = 14
 - <kde.org> = 12
 - <blogs.gnome.org> = 11
@@ -42,6 +42,7 @@ Top Sources:
 - <docs.kernel.org> = 3
 - <filipfila.wordpress.com> = 3
 - <itsfoss.com> = 3
+- <lkml.rescloud.iu.edu> = 3
 - <omarchy.org> = 3
 - <phabricator.kde.org> = 3
 - <pointieststick.com> = 3
@@ -84,7 +85,6 @@ Top Sources:
 - <linuxiac.com> = 2
 - <linuxmint.com> = 2
 - <lkml.iu.edu> = 2
-- <lkml.rescloud.iu.edu> = 2
 - <marco-nett.de> = 2
 - <mastodon.social> = 2
 - <md.archlinux.org> = 2
@@ -229,6 +229,7 @@ Top Sources:
 - <tweakers.net> = 1
 - <usbguard.github.io> = 1
 - <uutils.org> = 1
+- <vino.fireburn.co.uk> = 1
 - <voidlinux.org> = 1
 - <waydro.id> = 1
 - <wiki.gentoo.org> = 1
@@ -276,6 +277,19 @@ Top Sources:
 - <xlibre.net> = 1
 - <zamundaaa.github.io> = 1
 
+
+## This Dev Is Going To War With Synaptics
+
+- ID: G71Z_DNLWgo
+- Published: 2026-12-09T16:30:21+00:00
+
+### References
+
+- <https://www.phoronix.com/news/Synaptics-Blocks-Vino-Driver>
+- <https://lkml.rescloud.iu.edu/hypermail/linux/kernel/2610.1/14966.html>
+- <https://lore.kernel.org/all/CAHbf0-HH+r47O_FY2-5+pGn4y+SCM=B0xnqEUEK4-+YZ4eMb8Q@mail.gmail.com/>
+- <https://github.com/FireBurn/Vino>
+- <https://vino.fireburn.co.uk/>
 
 ## KDE Just Made A Fantastic Change To The System Tray
 
