@@ -219,8 +219,14 @@
     "the-linux-experiment.creator-spring.com"
   ],
   "feedURL": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5UAwBUum7CPN5buc-_N1Fw",
-  "lastVideoID": "tj7YLJ1my3o",
+  "lastVideoID": "nkDLdtx7e50",
   "videos": [
+    {
+      "id": "nkDLdtx7e50",
+      "published": "2026-12-09T11:13:41+00:00",
+      "title": "Is Firefox getting GOOD again? A look at all they've done in a year!",
+      "urls": []
+    },
     {
       "id": "tj7YLJ1my3o",
       "published": "2026-12-05T08:20:37+00:00",

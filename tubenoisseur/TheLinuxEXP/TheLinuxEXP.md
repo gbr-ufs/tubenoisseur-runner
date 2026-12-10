@@ -207,6 +207,14 @@ Top Sources:
 - <xint.io> = 1
 
 
+## Is Firefox getting GOOD again? A look at all they've done in a year!
+
+- ID: nkDLdtx7e50
+- Published: 2026-12-09T11:13:41+00:00
+
+### References
+
+
 ## New Nvidia driver fully unlocks GPUs, Linux toughens AI rules & other Linux Weekly News
 
 - ID: tj7YLJ1my3o
