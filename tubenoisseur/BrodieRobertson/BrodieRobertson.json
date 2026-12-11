@@ -116,6 +116,7 @@
     "itp.cdn.icann.org": 1,
     "itsfoss.com": 3,
     "jellyfin.org": 1,
+    "jobs.ea.com": 2,
     "kaffee.hnf.de": 1,
     "kde.org": 12,
     "ladybird.org": 6,
@@ -155,7 +156,7 @@
     "nobaraproject.org": 1,
     "odin-lang.org": 1,
     "omarchy.org": 3,
-    "onlineservices.epicgames.com": 2,
+    "onlineservices.epicgames.com": 4,
     "openai.com": 1,
     "opencourant.org": 1,
     "pagure.io": 1,
@@ -284,8 +285,19 @@
     "ncs.io"
   ],
   "feedURL": "https://www.youtube.com/feeds/videos.xml?channel_id=UCld68syR8Wi-GY_n4CaoJGA",
-  "lastVideoID": "G71Z_DNLWgo",
+  "lastVideoID": "Kev24DrNeAk",
   "videos": [
+    {
+      "id": "Kev24DrNeAk",
+      "published": "2026-12-10T16:30:29+00:00",
+      "title": "EACv2 Is Already Causing Big Changes On Linux",
+      "urls": [
+        "https://onlineservices.epicgames.com/news/introducing-easy-anti-cheat-linux-v2",
+        "https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta",
+        "https://jobs.ea.com/en_US/careers/JobDetail/Sr-Manager-Anti-Cheat-Engineering/216759",
+        "https://jobs.ea.com/en_US/careers/JobDetail/Senior-Anti-Cheat-Engineer-ARM64/212781"
+      ]
+    },
     {
       "id": "G71Z_DNLWgo",
       "published": "2026-12-09T16:30:21+00:00",

@@ -35,6 +35,7 @@ Top Sources:
 - <en.wikipedia.org> = 4
 - <git.kernel.org> = 4
 - <ioctl.fail> = 4
+- <onlineservices.epicgames.com> = 4
 - <www.gamingonlinux.com> = 4
 - <www.ietf.org> = 4
 - <archive.md> = 3
@@ -81,6 +82,7 @@ Top Sources:
 - <gist.github.com> = 2
 - <git.devuan.org> = 2
 - <gjs.guide> = 2
+- <jobs.ea.com> = 2
 - <leginfo.legislature.ca.gov> = 2
 - <linuxiac.com> = 2
 - <linuxmint.com> = 2
@@ -91,7 +93,6 @@ Top Sources:
 - <media.social.kernel.org> = 2
 - <medium.com> = 2
 - <newgtldprogram.icann.org> = 2
-- <onlineservices.epicgames.com> = 2
 - <quantumproductions.info> = 2
 - <quentinsf.com> = 2
 - <servo.org> = 2
@@ -277,6 +278,18 @@ Top Sources:
 - <xlibre.net> = 1
 - <zamundaaa.github.io> = 1
 
+
+## EACv2 Is Already Causing Big Changes On Linux
+
+- ID: Kev24DrNeAk
+- Published: 2026-12-10T16:30:29+00:00
+
+### References
+
+- <https://onlineservices.epicgames.com/news/introducing-easy-anti-cheat-linux-v2>
+- <https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta>
+- <https://jobs.ea.com/en_US/careers/JobDetail/Sr-Manager-Anti-Cheat-Engineering/216759>
+- <https://jobs.ea.com/en_US/careers/JobDetail/Senior-Anti-Cheat-Engineer-ARM64/212781>
 
 ## This Dev Is Going To War With Synaptics
 
