@@ -2,17 +2,17 @@
 
 Top Sources:
 
-- <www.phoronix.com> = 62
-- <linuxiac.com> = 46
+- <www.phoronix.com> = 63
+- <linuxiac.com> = 47
 - <itsfoss.com> = 37
 - <www.gamingonlinux.com> = 33
 - <github.com> = 30
-- <www.omgubuntu.co.uk> = 28
-- <www.techradar.com> = 23
+- <www.omgubuntu.co.uk> = 29
+- <www.techradar.com> = 24
 - <discourse.ubuntu.com> = 13
-- <blogs.gnome.org> = 10
+- <blogs.gnome.org> = 11
+- <blog.documentfoundation.org> = 10
 - <arstechnica.com> = 9
-- <blog.documentfoundation.org> = 9
 - <blog.linuxmint.com> = 8
 - <blog.mozilla.org> = 8
 - <9to5linux.com> = 7
@@ -24,8 +24,10 @@ Top Sources:
 - <blogs.kde.org> = 4
 - <discussion.fedoraproject.org> = 4
 - <gitlab.gnome.org> = 4
+- <kde.org> = 4
 - <proton.me> = 4
 - <www.bleepingcomputer.com> = 4
+- <feed.itsfoss.com> = 3
 - <frame.work> = 3
 - <lists.fedoraproject.org> = 3
 - <pointieststick.com> = 3
@@ -43,19 +45,19 @@ Top Sources:
 - <canonical.com> = 2
 - <community.kde.org> = 2
 - <cutefish.org> = 2
-- <feed.itsfoss.com> = 2
 - <gs.statcounter.com> = 2
 - <guides.frame.work> = 2
 - <hostinger.com> = 2
-- <kde.org> = 2
 - <lists.debian.org> = 2
 - <modal.cx> = 2
 - <onlineservices.epicgames.com> = 2
+- <system76.com> = 2
 - <techcrunch.com> = 2
 - <tintotint.eu> = 2
 - <ubuntu.com> = 2
 - <www.bbc.com> = 2
 - <www.collabora.com> = 2
+- <www.computerworld.com> = 2
 - <www.firefox.com> = 2
 - <www.fsf.org> = 2
 - <www.gimp.org> = 2
@@ -89,6 +91,7 @@ Top Sources:
 - <community.bitwarden.com> = 1
 - <consumerrights.wiki> = 1
 - <cybernews.com> = 1
+- <decrypt.co> = 1
 - <deutschland-stack.gov.de> = 1
 - <devblogs.microsoft.com> = 1
 - <devices.ubuntu-touch.io> = 1
@@ -156,7 +159,6 @@ Top Sources:
 - <starling.build> = 1
 - <superfile.dev> = 1
 - <support.mozilla.org> = 1
-- <system76.com> = 1
 - <t.me> = 1
 - <tesk.page> = 1
 - <thecybersecguru.com> = 1
@@ -175,7 +177,6 @@ Top Sources:
 - <www.cloudflare.com> = 1
 - <www.cnet.com> = 1
 - <www.collaboraonline.com> = 1
-- <www.computerworld.com> = 1
 - <www.debian.org> = 1
 - <www.digitalfoundry.net> = 1
 - <www.dw.com> = 1
@@ -206,6 +207,26 @@ Top Sources:
 - <x.com> = 1
 - <xint.io> = 1
 
+
+## KDE gets big donations, A.I. has broken certain forms of encryption - Linux Weekly News
+
+- ID: cBi7YkxRKvE
+- Published: 2026-12-11T13:12:00+00:00
+
+### References
+
+- <https://kde.org/fundraisers/yearend2026/>
+- <https://kde.org/announcements/gear/26.12.0/>
+- <https://feed.itsfoss.com/link/24361/17543502/linux-vme-user-driver-removal>
+- <https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/>
+- <https://www.computerworld.com/article/4257663/google-is-discontinuing-support-for-older-certificates-in-chrome.html>
+- <https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report>
+- <https://www.techradar.com/vpn/vpn-privacy-security/we-will-not-apply-for-it-proton-rejects-direct-eu-law-enforcement-data-requests>
+- <https://www.omgubuntu.co.uk/2026/12/ubuntu-redesigned-welcome-screen>
+- <https://system76.com/blog/post/join-cosmic-orbit>
+- <https://linuxiac.com/zorin-os-18-2-makes-switching-from-windows-to-linux-even-easier/>
+- <https://www.phoronix.com/news/Linux-7.5-Nova-Rust-DRM>
+- <https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/>
 
 ## Is Firefox getting GOOD again? A look at all they've done in a year!
 
