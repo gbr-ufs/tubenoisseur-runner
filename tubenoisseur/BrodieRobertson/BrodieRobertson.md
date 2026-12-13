@@ -9,8 +9,8 @@ Top Sources:
 - <www.phoronix.com> = 17
 - <www.reddit.com> = 17
 - <youtu.be> = 14
+- <blogs.gnome.org> = 12
 - <kde.org> = 12
-- <blogs.gnome.org> = 11
 - <blogs.kde.org> = 10
 - <gitlab.freedesktop.org> = 10
 - <invent.kde.org> = 10
@@ -18,9 +18,9 @@ Top Sources:
 - <web.archive.org> = 9
 - <wiki.archlinux.org> = 9
 - <www.sovereign.tech> = 9
+- <discourse.gnome.org> = 8
 - <aur.archlinux.org> = 7
 - <daniel.haxx.se> = 7
-- <discourse.gnome.org> = 7
 - <lists.debian.org> = 7
 - <news.ycombinator.com> = 7
 - <store.steampowered.com> = 7
@@ -237,6 +237,7 @@ Top Sources:
 - <wiki.mate-desktop.org> = 1
 - <wiki.xfce.org> = 1
 - <www.8bitdo.com> = 1
+- <www.bassi.io> = 1
 - <www.cloudflarestatus.com> = 1
 - <www.compart.com> = 1
 - <www.damnsmalllinux.org> = 1
@@ -278,6 +279,17 @@ Top Sources:
 - <xlibre.net> = 1
 - <zamundaaa.github.io> = 1
 
+
+## GNOME Is Breaking Apart Over AI
+
+- ID: unk2caDMj5A
+- Published: 2026-12-12T16:30:24+00:00
+
+### References
+
+- <https://discourse.gnome.org/t/rfc-policy-on-the-use-of-generative-artificial-intelligence-for-gnome-projects/40151>
+- <https://www.bassi.io/articles/2026/11/27/exit-music-for-a-film/>
+- <https://blogs.gnome.org/aday/2026/12/07/on-the-ai-rfc/>
 
 ## EACv2 Is Already Causing Big Changes On Linux
 

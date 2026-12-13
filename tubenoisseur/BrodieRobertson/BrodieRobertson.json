@@ -30,7 +30,7 @@
     "blog.vaxry.net": 1,
     "blog.vladzahorodnii.com": 2,
     "blogs.gentoo.org": 1,
-    "blogs.gnome.org": 11,
+    "blogs.gnome.org": 12,
     "blogs.kde.org": 10,
     "blogs.microsoft.com": 1,
     "blogs.windows.com": 1,
@@ -63,7 +63,7 @@
     "devuanusers.com": 1,
     "discord.com": 2,
     "discourse.flathub.org": 1,
-    "discourse.gnome.org": 7,
+    "discourse.gnome.org": 8,
     "discourse.nixos.org": 1,
     "discourse.ubuntu.com": 4,
     "discuss.cachyos.org": 2,
@@ -210,6 +210,7 @@
     "wiki.xfce.org": 1,
     "www.8bitdo.com": 1,
     "www.anthropic.com": 2,
+    "www.bassi.io": 1,
     "www.cl.cam.ac.uk": 3,
     "www.cloudflare.com": 2,
     "www.cloudflarestatus.com": 1,
@@ -285,8 +286,18 @@
     "ncs.io"
   ],
   "feedURL": "https://www.youtube.com/feeds/videos.xml?channel_id=UCld68syR8Wi-GY_n4CaoJGA",
-  "lastVideoID": "Kev24DrNeAk",
+  "lastVideoID": "unk2caDMj5A",
   "videos": [
+    {
+      "id": "unk2caDMj5A",
+      "published": "2026-12-12T16:30:24+00:00",
+      "title": "GNOME Is Breaking Apart Over AI",
+      "urls": [
+        "https://discourse.gnome.org/t/rfc-policy-on-the-use-of-generative-artificial-intelligence-for-gnome-projects/40151",
+        "https://www.bassi.io/articles/2026/11/27/exit-music-for-a-film/",
+        "https://blogs.gnome.org/aday/2026/12/07/on-the-ai-rfc/"
+      ]
+    },
     {
       "id": "Kev24DrNeAk",
       "published": "2026-12-10T16:30:29+00:00",
