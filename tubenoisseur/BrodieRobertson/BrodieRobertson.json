@@ -67,7 +67,7 @@
     "discourse.nixos.org": 1,
     "discourse.ubuntu.com": 4,
     "discuss.cachyos.org": 2,
-    "discuss.kde.org": 2,
+    "discuss.kde.org": 3,
     "discussion.fedoraproject.org": 2,
     "distrofighter.com": 1,
     "distrosea.com": 1,
@@ -164,7 +164,7 @@
     "phabricator.kde.org": 3,
     "pinheiro-kde.blogspot.com": 1,
     "plasma-bigscreen.org": 1,
-    "pointieststick.com": 3,
+    "pointieststick.com": 4,
     "prayag2.github.io": 1,
     "press.siemens.com": 1,
     "quantumproductions.info": 2,
@@ -193,6 +193,7 @@
     "supakeen.com": 1,
     "sw.kovidgoyal.net": 1,
     "terminal2shell.com": 1,
+    "thelibre.news": 1,
     "tweakers.net": 1,
     "ubuntu.com": 2,
     "upload.wikimedia.org": 3,
@@ -286,8 +287,18 @@
     "ncs.io"
   ],
   "feedURL": "https://www.youtube.com/feeds/videos.xml?channel_id=UCld68syR8Wi-GY_n4CaoJGA",
-  "lastVideoID": "unk2caDMj5A",
+  "lastVideoID": "hS0cr3-DwLg",
   "videos": [
+    {
+      "id": "hS0cr3-DwLg",
+      "published": "2026-12-13T16:30:33+00:00",
+      "title": "KDE Is Debating The Use Of AI Again",
+      "urls": [
+        "https://discuss.kde.org/t/sorry-to-bring-up-a-contentious-topic-kde-ai-llm-policy/46333",
+        "https://pointieststick.com/2026/09/23/kde-and-ai-and-you-and-me/",
+        "https://thelibre.news/how-i-closed-one-third-of-all-plasma-bugs/"
+      ]
+    },
     {
       "id": "unk2caDMj5A",
       "published": "2026-12-12T16:30:24+00:00",

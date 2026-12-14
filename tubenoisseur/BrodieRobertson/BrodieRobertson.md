@@ -36,17 +36,18 @@ Top Sources:
 - <git.kernel.org> = 4
 - <ioctl.fail> = 4
 - <onlineservices.epicgames.com> = 4
+- <pointieststick.com> = 4
 - <www.gamingonlinux.com> = 4
 - <www.ietf.org> = 4
 - <archive.md> = 3
 - <archlinux.org> = 3
+- <discuss.kde.org> = 3
 - <docs.kernel.org> = 3
 - <filipfila.wordpress.com> = 3
 - <itsfoss.com> = 3
 - <lkml.rescloud.iu.edu> = 3
 - <omarchy.org> = 3
 - <phabricator.kde.org> = 3
-- <pointieststick.com> = 3
 - <social.treehouse.systems> = 3
 - <stackoverflow.blog> = 3
 - <steambrew.app> = 3
@@ -75,7 +76,6 @@ Top Sources:
 - <desktopsummit.org> = 2
 - <discord.com> = 2
 - <discuss.cachyos.org> = 2
-- <discuss.kde.org> = 2
 - <discussion.fedoraproject.org> = 2
 - <forum.artixlinux.org> = 2
 - <forums.linuxmint.com> = 2
@@ -227,6 +227,7 @@ Top Sources:
 - <supakeen.com> = 1
 - <sw.kovidgoyal.net> = 1
 - <terminal2shell.com> = 1
+- <thelibre.news> = 1
 - <tweakers.net> = 1
 - <usbguard.github.io> = 1
 - <uutils.org> = 1
@@ -279,6 +280,17 @@ Top Sources:
 - <xlibre.net> = 1
 - <zamundaaa.github.io> = 1
 
+
+## KDE Is Debating The Use Of AI Again
+
+- ID: hS0cr3-DwLg
+- Published: 2026-12-13T16:30:33+00:00
+
+### References
+
+- <https://discuss.kde.org/t/sorry-to-bring-up-a-contentious-topic-kde-ai-llm-policy/46333>
+- <https://pointieststick.com/2026/09/23/kde-and-ai-and-you-and-me/>
+- <https://thelibre.news/how-i-closed-one-third-of-all-plasma-bugs/>
 
 ## GNOME Is Breaking Apart Over AI
 
