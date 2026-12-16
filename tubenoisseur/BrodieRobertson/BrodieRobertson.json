@@ -65,7 +65,7 @@
     "discourse.flathub.org": 1,
     "discourse.gnome.org": 8,
     "discourse.nixos.org": 1,
-    "discourse.ubuntu.com": 4,
+    "discourse.ubuntu.com": 6,
     "discuss.cachyos.org": 2,
     "discuss.kde.org": 3,
     "discussion.fedoraproject.org": 2,
@@ -80,6 +80,7 @@
     "docs.kernel.org": 3,
     "en.opensuse.org": 1,
     "en.wikipedia.org": 4,
+    "ericheickmeyer.com": 1,
     "excalidraw.com": 1,
     "fedoraproject.org": 1,
     "filipfila.wordpress.com": 3,
@@ -89,7 +90,7 @@
     "forum.endeavouros.com": 1,
     "forum.garudalinux.org": 1,
     "forums.linuxmint.com": 2,
-    "freebsdfoundation.org": 1,
+    "freebsdfoundation.org": 2,
     "gemmei.ftp.acc.umu.se": 1,
     "getartcraft.com": 1,
     "gist.github.com": 2,
@@ -97,7 +98,7 @@
     "git.kernel.org": 4,
     "gitea-open-letter.coding.social": 1,
     "gitea.com": 1,
-    "github.com": 92,
+    "github.com": 93,
     "gitlab.com": 1,
     "gitlab.freedesktop.org": 10,
     "gitlab.gnome.org": 6,
@@ -108,6 +109,7 @@
     "gs.statcounter.com": 1,
     "hachyderm.io": 1,
     "hendassa100k.github.io": 1,
+    "hyperknot.com": 1,
     "ideas.obsproject.com": 1,
     "inoti.fyi": 1,
     "invent.kde.org": 10,
@@ -152,7 +154,7 @@
     "my.devsuite.app": 1,
     "neil.fraser.name": 1,
     "newgtldprogram.icann.org": 2,
-    "news.ycombinator.com": 7,
+    "news.ycombinator.com": 8,
     "nobaraproject.org": 1,
     "odin-lang.org": 1,
     "omarchy.org": 3,
@@ -272,7 +274,7 @@
     "www.windowslatest.com": 2,
     "www.wiz.io": 1,
     "www.zdnet.com": 2,
-    "x.com": 29,
+    "x.com": 30,
     "xint.io": 1,
     "xkcd.com": 2,
     "xlibre.net": 1,
@@ -287,8 +289,37 @@
     "ncs.io"
   ],
   "feedURL": "https://www.youtube.com/feeds/videos.xml?channel_id=UCld68syR8Wi-GY_n4CaoJGA",
-  "lastVideoID": "hS0cr3-DwLg",
+  "lastVideoID": "qN7X6f47Uoo",
   "videos": [
+    {
+      "id": "qN7X6f47Uoo",
+      "published": "2026-12-16T16:30:10+00:00",
+      "title": "This Ubuntu Linux Flavour Almost Just Died",
+      "urls": [
+        "https://ericheickmeyer.com/2026/12/12/why-i-stepped-down-from-ubuntu/",
+        "https://discourse.ubuntu.com/t/edubuntu-and-ubuntu-studio-core-team-changes/93080",
+        "https://discourse.ubuntu.com/t/ubuntu-mate-seeking-maintainers/79264"
+      ]
+    },
+    {
+      "id": "tUuPSoZUYcY",
+      "published": "2026-12-15T16:30:36+00:00",
+      "title": "Github Was Just Caught Not Paying Out Donations",
+      "urls": [
+        "https://x.com/GergelyOrosz/status/2131014670475792540",
+        "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+        "https://news.ycombinator.com/item?id=50837118",
+        "https://github.com/orgs/community/discussions/146835"
+      ]
+    },
+    {
+      "id": "_v2ldp8dc78",
+      "published": "2026-12-14T16:30:38+00:00",
+      "title": "FreeBSD Just Got 500k Of Funding",
+      "urls": [
+        "https://freebsdfoundation.org/blog/sovereign-tech-agency-commissions-additional-464160-e-of-freebsd-improvements-for-enterprise/"
+      ]
+    },
     {
       "id": "hS0cr3-DwLg",
       "published": "2026-12-13T16:30:33+00:00",

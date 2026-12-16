@@ -2,9 +2,9 @@
 
 Top Sources:
 
-- <github.com> = 92
+- <github.com> = 93
 - <lists.archlinux.org> = 34
-- <x.com> = 29
+- <x.com> = 30
 - <lore.kernel.org> = 24
 - <www.phoronix.com> = 17
 - <www.reddit.com> = 17
@@ -19,11 +19,12 @@ Top Sources:
 - <wiki.archlinux.org> = 9
 - <www.sovereign.tech> = 9
 - <discourse.gnome.org> = 8
+- <news.ycombinator.com> = 8
 - <aur.archlinux.org> = 7
 - <daniel.haxx.se> = 7
 - <lists.debian.org> = 7
-- <news.ycombinator.com> = 7
 - <store.steampowered.com> = 7
+- <discourse.ubuntu.com> = 6
 - <gitlab.gnome.org> = 6
 - <ladybird.org> = 6
 - <blog.davidedmundson.co.uk> = 5
@@ -31,7 +32,6 @@ Top Sources:
 - <www.debian.org> = 5
 - <www.osnews.com> = 5
 - <bugs.launchpad.net> = 4
-- <discourse.ubuntu.com> = 4
 - <en.wikipedia.org> = 4
 - <git.kernel.org> = 4
 - <ioctl.fail> = 4
@@ -79,6 +79,7 @@ Top Sources:
 - <discussion.fedoraproject.org> = 2
 - <forum.artixlinux.org> = 2
 - <forums.linuxmint.com> = 2
+- <freebsdfoundation.org> = 2
 - <gist.github.com> = 2
 - <git.devuan.org> = 2
 - <gjs.guide> = 2
@@ -161,13 +162,13 @@ Top Sources:
 - <docs.flathub.org> = 1
 - <docs.freebsd.org> = 1
 - <en.opensuse.org> = 1
+- <ericheickmeyer.com> = 1
 - <excalidraw.com> = 1
 - <fedoraproject.org> = 1
 - <flutter.dev> = 1
 - <forge.fedoraproject.org> = 1
 - <forum.endeavouros.com> = 1
 - <forum.garudalinux.org> = 1
-- <freebsdfoundation.org> = 1
 - <gemmei.ftp.acc.umu.se> = 1
 - <getartcraft.com> = 1
 - <gitea-open-letter.coding.social> = 1
@@ -179,6 +180,7 @@ Top Sources:
 - <gs.statcounter.com> = 1
 - <hachyderm.io> = 1
 - <hendassa100k.github.io> = 1
+- <hyperknot.com> = 1
 - <ideas.obsproject.com> = 1
 - <inoti.fyi> = 1
 - <issues.chromium.org> = 1
@@ -280,6 +282,38 @@ Top Sources:
 - <xlibre.net> = 1
 - <zamundaaa.github.io> = 1
 
+
+## This Ubuntu Linux Flavour Almost Just Died
+
+- ID: qN7X6f47Uoo
+- Published: 2026-12-16T16:30:10+00:00
+
+### References
+
+- <https://ericheickmeyer.com/2026/12/12/why-i-stepped-down-from-ubuntu/>
+- <https://discourse.ubuntu.com/t/edubuntu-and-ubuntu-studio-core-team-changes/93080>
+- <https://discourse.ubuntu.com/t/ubuntu-mate-seeking-maintainers/79264>
+
+## Github Was Just Caught Not Paying Out Donations
+
+- ID: tUuPSoZUYcY
+- Published: 2026-12-15T16:30:36+00:00
+
+### References
+
+- <https://x.com/GergelyOrosz/status/2131014670475792540>
+- <https://hyperknot.com/blog/github-sponsors-fee-bug/>
+- <https://news.ycombinator.com/item?id=50837118>
+- <https://github.com/orgs/community/discussions/146835>
+
+## FreeBSD Just Got 500k Of Funding
+
+- ID: _v2ldp8dc78
+- Published: 2026-12-14T16:30:38+00:00
+
+### References
+
+- <https://freebsdfoundation.org/blog/sovereign-tech-agency-commissions-additional-464160-e-of-freebsd-improvements-for-enterprise/>
 
 ## KDE Is Debating The Use Of AI Again
 
