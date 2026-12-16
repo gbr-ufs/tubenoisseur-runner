@@ -82,7 +82,7 @@
     "hostinger.com": 2,
     "hwbusters.com": 1,
     "inkscape.org": 1,
-    "internxt.com": 6,
+    "internxt.com": 7,
     "isene.org": 1,
     "itsfoss.com": 37,
     "junocomputers.com": 1,
@@ -220,8 +220,16 @@
     "the-linux-experiment.creator-spring.com"
   ],
   "feedURL": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5UAwBUum7CPN5buc-_N1Fw",
-  "lastVideoID": "cBi7YkxRKvE",
+  "lastVideoID": "ZiGYps5mElM",
   "videos": [
+    {
+      "id": "ZiGYps5mElM",
+      "published": "2026-12-15T11:38:20+00:00",
+      "title": "LINUX MINT 27: a massive release with BIG features!",
+      "urls": [
+        "https://internxt.com/thelinuxexp"
+      ]
+    },
     {
       "id": "cBi7YkxRKvE",
       "published": "2026-12-11T13:12:00+00:00",

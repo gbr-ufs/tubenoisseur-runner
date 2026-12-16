@@ -16,7 +16,7 @@ Top Sources:
 - <blog.linuxmint.com> = 8
 - <blog.mozilla.org> = 8
 - <9to5linux.com> = 7
-- <internxt.com> = 6
+- <internxt.com> = 7
 - <store.steampowered.com> = 6
 - <fedoramagazine.org> = 5
 - <www.androidauthority.com> = 5
@@ -207,6 +207,15 @@ Top Sources:
 - <x.com> = 1
 - <xint.io> = 1
 
+
+## LINUX MINT 27: a massive release with BIG features!
+
+- ID: ZiGYps5mElM
+- Published: 2026-12-15T11:38:20+00:00
+
+### References
+
+- <https://internxt.com/thelinuxexp>
 
 ## KDE gets big donations, A.I. has broken certain forms of encryption - Linux Weekly News
 
